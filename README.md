@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0064-minimum-path-sum) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0022-generate-parentheses) |
 | [0045-jump-game-ii](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0045-jump-game-ii) |
+| [0053-maximum-subarray](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0063-unique-paths-ii) |
@@ -359,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/Durgeshchouhan13776/75DaysLeetCodeChallenge/tree/master/0912-sort-an-array) |
