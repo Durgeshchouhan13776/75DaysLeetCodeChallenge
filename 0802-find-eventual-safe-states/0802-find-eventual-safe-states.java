@@ -6,7 +6,9 @@ class Solution {
         int[] check = new int[V];
 
         for(int i=0; i<V; i++){
+            if(vis[i]==0){
             dfs(i,graph,vis,pathVis,check);
+            }
         }
 
         List<Integer> ans = new ArrayList<>();
